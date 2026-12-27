@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.tvfreedom.diagnostics'
+    compileSdk 35
+    defaultConfig { applicationId 'com.tvfreedom.diagnostics'; minSdk 26; targetSdk 35; versionCode 1; versionName '1.0' }
+}
